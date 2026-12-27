@@ -1,0 +1,307 @@
+# German translation of Dicepad.
+# SPDX-License-Identifier: GPL-3.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: dicepad\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27 20:52+0000\n"
+"PO-Revision-Date: 2026-12-27 20:00+0000\n"
+"Last-Translator: woidboy\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/dicepad/main.py:38 src/dicepad/window.py:348
+msgid "Dicepad"
+msgstr "Dicepad"
+
+#: src/dicepad/main.py:42
+msgid "The score sheet for your dice game night"
+msgstr "Der Punktezettel für den Würfelabend"
+
+#: src/dicepad/window.py:33
+msgid "Ones"
+msgstr "Einser"
+
+#: src/dicepad/window.py:34
+msgid "Twos"
+msgstr "Zweier"
+
+#: src/dicepad/window.py:35
+msgid "Threes"
+msgstr "Dreier"
+
+#: src/dicepad/window.py:36
+msgid "Fours"
+msgstr "Vierer"
+
+#: src/dicepad/window.py:37
+msgid "Fives"
+msgstr "Fünfer"
+
+#: src/dicepad/window.py:38
+msgid "Sixes"
+msgstr "Sechser"
+
+#: src/dicepad/window.py:39
+msgid "Three of a Kind"
+msgstr "Dreierpasch"
+
+#: src/dicepad/window.py:40
+msgid "Four of a Kind"
+msgstr "Viererpasch"
+
+#: src/dicepad/window.py:41
+msgid "Full House"
+msgstr "Full House"
+
+#: src/dicepad/window.py:42
+msgid "Small Straight"
+msgstr "Kleine Straße"
+
+#: src/dicepad/window.py:43
+msgid "Large Straight"
+msgstr "Große Straße"
+
+#: src/dicepad/window.py:44
+msgid "Five of a Kind"
+msgstr "Fünferpasch"
+
+#: src/dicepad/window.py:45
+msgid "Chance"
+msgstr "Chance"
+
+#: src/dicepad/window.py:51
+msgid "How many did you roll?"
+msgstr "Wie viele hast du gewürfelt?"
+
+#: src/dicepad/window.py:53
+msgid "At least three equal dice: the sum of all dice"
+msgstr "Mindestens drei gleiche: alle Augen zählen"
+
+#: src/dicepad/window.py:54
+msgid "At least four equal dice: the sum of all dice"
+msgstr "Mindestens vier gleiche: alle Augen zählen"
+
+#: src/dicepad/window.py:55
+msgid "Three equal dice and a pair"
+msgstr "Drei gleiche und ein Paar"
+
+#: src/dicepad/window.py:56
+msgid "Four numbers in a row"
+msgstr "Vier Zahlen in Folge"
+
+#: src/dicepad/window.py:57
+msgid "Five numbers in a row"
+msgstr "Fünf Zahlen in Folge"
+
+#: src/dicepad/window.py:58
+msgid "Five equal dice"
+msgstr "Fünf gleiche"
+
+#: src/dicepad/window.py:59
+msgid "Any dice: the sum of all dice"
+msgstr "Beliebiger Wurf: alle Augen zählen"
+
+#: src/dicepad/window.py:64
+#, python-format
+msgid "%d point"
+msgid_plural "%d points"
+msgstr[0] "%d Punkt"
+msgstr[1] "%d Punkte"
+
+#: src/dicepad/window.py:110
+msgid "empty"
+msgstr "leer"
+
+#: src/dicepad/window.py:114 src/dicepad/window.py:569
+msgid "struck out"
+msgstr "gestrichen"
+
+#: src/dicepad/window.py:156
+msgid "Strike Out"
+msgstr "Streichen"
+
+#: src/dicepad/window.py:161
+msgid "Clear Field"
+msgstr "Feld leeren"
+
+#: src/dicepad/window.py:186
+msgid "Player"
+msgstr "Spieler"
+
+#: src/dicepad/window.py:192
+msgid "Name"
+msgstr "Name"
+
+#: src/dicepad/window.py:197
+msgid "Position"
+msgstr "Position"
+
+#: src/dicepad/window.py:198
+msgid "Move Forward"
+msgstr "Nach vorn"
+
+#: src/dicepad/window.py:199
+msgid "Move Back"
+msgstr "Nach hinten"
+
+#: src/dicepad/window.py:208
+msgid "Remove Player"
+msgstr "Spieler entfernen"
+
+#: src/dicepad/window.py:216 src/dicepad/window.py:605
+#: src/dicepad/window.py:634
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: src/dicepad/window.py:219
+msgid "Save"
+msgstr "Speichern"
+
+#: src/dicepad/window.py:243
+#, python-brace-format
+msgid "{position} of {count}"
+msgstr "{position} von {count}"
+
+#: src/dicepad/window.py:268
+#, python-brace-format
+msgid "{name} removed"
+msgstr "{name} entfernt"
+
+#: src/dicepad/window.py:273 src/dicepad/window.py:369
+msgid "Standings"
+msgstr "Rangliste"
+
+#: src/dicepad/window.py:282
+msgid "Game finished"
+msgstr "Spiel beendet"
+
+#: src/dicepad/window.py:284
+#, python-brace-format
+msgid "{name} wins!"
+msgstr "{name} gewinnt!"
+
+#: src/dicepad/window.py:286
+msgid "It’s a tie!"
+msgstr "Unentschieden!"
+
+#: src/dicepad/window.py:288
+msgid "This Game"
+msgstr "Dieses Spiel"
+
+#: src/dicepad/window.py:292
+#, python-brace-format
+msgid "{filled} of 13 fields filled"
+msgstr "{filled} von 13 Feldern ausgefüllt"
+
+#: src/dicepad/window.py:294
+msgid "with bonus"
+msgstr "mit Bonus"
+
+#: src/dicepad/window.py:309 src/dicepad/window.py:359
+#: src/dicepad/window.py:635
+msgid "New Game"
+msgstr "Neues Spiel"
+
+#: src/dicepad/window.py:317
+msgid "Past Games"
+msgstr "Vergangene Spiele"
+
+#: src/dicepad/window.py:318
+msgid "Delete Past Games"
+msgstr "Vergangene Spiele löschen"
+
+#: src/dicepad/window.py:342
+msgid "Past games deleted"
+msgstr "Vergangene Spiele gelöscht"
+
+#: src/dicepad/window.py:354 src/dicepad/window.py:544
+msgid "Undo"
+msgstr "Rückgängig"
+
+#: src/dicepad/window.py:360
+msgid "Add Player…"
+msgstr "Spieler hinzufügen …"
+
+#: src/dicepad/window.py:361
+msgid "Edit Player…"
+msgstr "Spieler bearbeiten …"
+
+#: src/dicepad/window.py:362
+msgid "Pass the Turn Automatically"
+msgstr "Automatisch weitergeben"
+
+#: src/dicepad/window.py:365
+msgid "About Dicepad"
+msgstr "Info zu Dicepad"
+
+#: src/dicepad/window.py:367
+msgid "Main Menu"
+msgstr "Hauptmenü"
+
+#: src/dicepad/window.py:379
+msgid "Upper Section"
+msgstr "Oberer Bereich"
+
+#: src/dicepad/window.py:381
+msgid "Lower Section"
+msgstr "Unterer Bereich"
+
+#: src/dicepad/window.py:417
+#, python-brace-format
+msgid "Player {number}"
+msgstr "Spieler {number}"
+
+#: src/dicepad/window.py:452
+msgid "Bonus"
+msgstr "Bonus"
+
+#: src/dicepad/window.py:466
+#, python-brace-format
+msgid "{points} points in this section"
+msgstr "{points} Punkte in diesem Bereich"
+
+#: src/dicepad/window.py:468
+msgid "Out of reach"
+msgstr "Nicht mehr erreichbar"
+
+#: src/dicepad/window.py:469
+#, python-brace-format
+msgid "{points} to go"
+msgstr "Noch {points}"
+
+#: src/dicepad/window.py:472
+#, python-brace-format
+msgid "{points} ahead"
+msgstr "{points} im Plus"
+
+#: src/dicepad/window.py:474
+#, python-brace-format
+msgid "{points} behind"
+msgstr "{points} im Minus"
+
+#: src/dicepad/window.py:486
+msgid "The game could not be saved"
+msgstr "Das Spiel konnte nicht gespeichert werden"
+
+#: src/dicepad/window.py:523 src/dicepad/window.py:604
+msgid "Add Player"
+msgstr "Spieler hinzufügen"
+
+#: src/dicepad/window.py:606
+msgid "Add"
+msgstr "Hinzufügen"
+
+#: src/dicepad/window.py:631
+msgid "Start a New Game?"
+msgstr "Neues Spiel starten?"
+
+#: src/dicepad/window.py:632
+msgid ""
+"The players stay, and their sheets are emptied. This game is not finished, "
+"so it is not kept under Past Games."
+msgstr "Die Spieler bleiben, ihre Zettel werden geleert. Dieses Spiel ist noch nicht beendet und erscheint deshalb nicht unter „Vergangene Spiele“."

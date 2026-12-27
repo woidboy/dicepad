@@ -1,0 +1,22 @@
+id: io.github.woidboy.Dicepad
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+command: dicepad
+
+# Keep the translations in the app itself: a single-file bundle does not
+# contain the separate locale extension.
+separate-locales: false
+
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+
+modules:
+  - name: dicepad
+    buildsystem: meson
+    sources:
+      - type: dir
+        path: ../..

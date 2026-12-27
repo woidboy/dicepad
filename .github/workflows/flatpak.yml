@@ -1,0 +1,61 @@
+name: Flatpak
+
+on:
+  # Every pushed branch gets a phone bundle (download it from the run's
+  # Artifacts). A pushed tag "v1.2.3" also gets a GitHub release with it.
+  push:
+  workflow_dispatch:
+
+jobs:
+  flatpak:
+    # Phones only: aarch64, built natively on GitHub's Arm runner.
+    name: Flatpak (aarch64)
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-51
+      options: --privileged
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v4
+      - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
+        with:
+          bundle: dicepad-aarch64.flatpak
+          manifest-path: build-aux/flatpak/io.github.woidboy.Dicepad.yml
+          cache-key: flatpak-builder-${{ github.sha }}
+          arch: aarch64
+          artifact-name: dicepad-aarch64
+
+  tests:
+    name: Tests
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y appstream desktop-file-utils gettext
+      - run: pip install pytest
+      - run: python -m pytest -q tests
+      - run: desktop-file-validate data/io.github.woidboy.Dicepad.desktop
+      - run: appstreamcli validate --no-net --explain data/io.github.woidboy.Dicepad.metainfo.xml
+      - run: msgfmt --check -o /dev/null po/de.po
+
+  release:
+    name: Release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [flatpak, tests]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dicepad-aarch64
+          path: dist
+      # Fails if the tag, meson.build and the metainfo disagree on the version.
+      - run: python3 tools/release_notes.py "$TAG" > notes.md
+      # If the release was already created on the website, only add the bundle.
+      - run: |
+          gh release view "$TAG" || gh release create "$TAG" --verify-tag --title "Dicepad ${TAG#v}" --notes-file notes.md
+          gh release upload "$TAG" --clobber $(find dist -name '*.flatpak')

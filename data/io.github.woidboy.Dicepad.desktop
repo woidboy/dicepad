@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Dicepad
+Comment=The score sheet for your dice game night
+Comment[de]=Der Punktezettel für den Würfelabend
+Exec=dicepad
+Icon=io.github.woidboy.Dicepad
+Terminal=false
+Type=Application
+Categories=Game;GTK;GNOME;
+Keywords=dice;score;sheet;points;game;
+Keywords[de]=Würfel;Punkte;Zettel;Block;Spiel;Pasch;
+StartupNotify=true
+DBusActivatable=false
+X-Purism-FormFactor=Workstation;Mobile;

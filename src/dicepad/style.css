@@ -1,0 +1,62 @@
+.score-row {
+  min-height: 44px;
+  padding: 0 14px 0 10px;
+}
+
+.score-value {
+  font-size: 1.25em;
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+.struck {
+  color: @error_color;
+}
+
+.sign {
+  font-weight: bold;
+  font-size: 0.95em;
+  opacity: 0.75;
+}
+
+.score-button {
+  min-height: 44px;
+  padding: 4px 0;
+  font-size: 1.15em;
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+.strike {
+  color: @error_color;
+}
+
+.chip {
+  padding: 5px 14px;
+  min-width: 48px;
+  border-radius: 12px;
+}
+
+.chip:checked {
+  background-color: @accent_bg_color;
+  color: @accent_fg_color;
+}
+
+.chip-total {
+  font-size: 1.2em;
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+.place {
+  min-width: 28px;
+  min-height: 28px;
+  border-radius: 9999px;
+  font-weight: bold;
+  background-color: alpha(currentColor, 0.1);
+}
+
+.place.first {
+  background-color: #f5c211;
+  color: #3d3846;
+}
