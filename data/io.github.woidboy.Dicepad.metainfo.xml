@@ -71,6 +71,14 @@
     <color type="primary" scheme_preference="dark">#a51d2d</color>
   </branding>
   <releases>
+    <release version="0.1.1" date="2026-12-27">
+      <description>
+        <p>Bug fix release.</p>
+        <ul>
+          <li>The dice in the upper section are shown correctly instead of as solid squares</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-12-27">
       <description>
         <p>First release.</p>
